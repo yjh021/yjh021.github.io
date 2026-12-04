@@ -10,7 +10,7 @@
   font-family: 'JetBrains Mono';
   src: local('JetBrains Mono'), url('/font/JetBrainsMono-Regular.woff2') format('woff2');
 }
-</style><script>var config = {"root":"/","search":{"preload":false,"activeHolder":"键入以继续","blurHolder":"数据检索","noResult":"无 $0 相关数据"},"code":{"codeInfo":"$0 - $1 行","copy":"复制"}}</script><link type="text/css" rel="stylesheet" href="/lib/encrypt/hbe.style.css"><script src="//unpkg.com/mermaid@10.5.0/dist/mermaid.min.js"></script><link type="text/css" rel="stylesheet" href="//unpkg.com/lightgallery@2.7.1/css/lightgallery.css"><link type="text/css" rel="stylesheet" href="//unpkg.com/lightgallery@2.7.1/css/lg-zoom.css"><link type="text/css" rel="stylesheet" href="//unpkg.com/lightgallery@2.7.1/css/lg-thumbnail.css"><link type="text/css" rel="stylesheet" href="/lib/fontawesome/css/all.min.css"><script>if (window.localStorage.getItem('theme-mode') === 'light' || window.matchMedia('(prefers-color-scheme:light)').matches)
+</style><script>var config = {"root":"/","search":{"preload":false,"activeHolder":"Enter here","blurHolder":"Search","noResult":"Data \"$0\" not found"},"code":{"codeInfo":"$0 - $1 lines","copy":"copy"}}</script><link type="text/css" rel="stylesheet" href="/lib/encrypt/hbe.style.css"><script src="//unpkg.com/mermaid@10.5.0/dist/mermaid.min.js"></script><link type="text/css" rel="stylesheet" href="//unpkg.com/lightgallery@2.7.1/css/lightgallery.css"><link type="text/css" rel="stylesheet" href="//unpkg.com/lightgallery@2.7.1/css/lg-zoom.css"><link type="text/css" rel="stylesheet" href="//unpkg.com/lightgallery@2.7.1/css/lg-thumbnail.css"><link type="text/css" rel="stylesheet" href="/lib/fontawesome/css/all.min.css"><script>if (window.localStorage.getItem('theme-mode') === 'light' || window.matchMedia('(prefers-color-scheme:light)').matches)
  document.documentElement.setAttribute('theme-mode', 'light')
 if (window.localStorage.getItem('theme-mode') === 'dark' || window.matchMedia('(prefers-color-scheme:dark)').matches)
  document.documentElement.setAttribute('theme-mode', 'dark')</script><style>@font-face {
@@ -23,7 +23,7 @@ if (window.localStorage.getItem('theme-mode') === 'dark' || window.matchMedia('(
 }</style><style>:root {
  --dark-background: url('https://ak.hypergryph.com/assets/index/images/ak/pc/bk.jpg');
  --light-background: url('/img/bk.jpg');
- --theme-encrypt-confirm: '确认'
+ --theme-encrypt-confirm: 'confirm'
 }</style><script defer src="/js/arknights.js"></script><script defer src="/js/search.js"></script><script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><script defer type="module">import mermaid from '//unpkg.com/mermaid@10.5.0/dist/mermaid.esm.mjs';
 window.mermaid = mermaid;
 code.paintMermaid();
@@ -64,8 +64,449 @@ lightGallery(document.getElementById('post-bg'), {
  }
 });
 document.addEventListener("pjax:complete", reset);reset()})</script><meta name="generator" content="Hexo 7.3.0"><link rel="alternate" href="/atom.xml" title="Blue Eagle's Blog" type="application/atom+xml">
-</head><body><div class="loading" style="opacity: 0;"><div class="loadingBar left"></div><div class="loadingBar right"></div></div><main><header class="closed"><div class="navBtn"><i class="navBtnIcon"><span class="navBtnIconBar"></span><span class="navBtnIconBar"></span><span class="navBtnIconBar"></span></i></div><nav><div class="navItem" id="search-header"><span class="navItemTitle"><input autocomplete="off" autocorrect="off" autocapitalize="none" placeholder="数据检索" spellcheck="false" maxlength="50" type="text" id="search-input"></span></div><div class="navItem" id="search-holder"></div><div class="search-popup" tabindex="0"><div id="search-result"></div></div><ol class="navContent"><li class="navItem"><a class="navBlock" href="/"><span class="navItemTitle">Home</span></a></li><li class="navItem" matchdata="categories,tags"><a class="navBlock" href="/archives/"><span class="navItemTitle">Archives</span></a></li></ol></nav></header><article><div id="post-bg"><div id="post-title"><h1>华为认证基础</h1></div><hr><div id="post-content"><h1>华为认证基础</h1>
-<h2 id="华为vrp系统基础"><a href="#华为vrp系统基础" class="headerlink" title="华为vrp系统基础"></a>华为vrp系统基础</h2>
+</head><body><div class="loading" style="opacity: 0;"><div class="loadingBar left"></div><div class="loadingBar right"></div></div><main><header class="closed"><div class="navBtn"><i class="navBtnIcon"><span class="navBtnIconBar"></span><span class="navBtnIconBar"></span><span class="navBtnIconBar"></span></i></div><nav><div class="navItem" id="search-header"><span class="navItemTitle"><input autocomplete="off" autocorrect="off" autocapitalize="none" placeholder="Search" spellcheck="false" maxlength="50" type="text" id="search-input"></span></div><div class="navItem" id="search-holder"></div><div class="search-popup" tabindex="0"><div id="search-result"></div></div><ol class="navContent"><li class="navItem"><a class="navBlock" href="/"><span class="navItemTitle">Home</span></a></li><li class="navItem" matchdata="categories,tags"><a class="navBlock" href="/archives/"><span class="navItemTitle">Archives</span></a></li></ol></nav></header><article><div id="post-bg"><div id="post-title"><h1>华为认证基础</h1></div><hr><div id="post-content"><h1>华为认证基础</h1>
+<blockquote>
+<p><strong>导读</strong>：本文是我备考 <strong>HCIA-Datacom（考试代码 H12-811）</strong> 的学习笔记与实验汇总。前半部分是认证体系、考试大纲和网络设备操作系统的理论梳理，后半部分是 VRP/YunShan OS 命令行实验的配置记录与截图。适合准备入门数通方向、或想系统过一遍 HCIA 知识点的同学。</p>
+</blockquote>
+<h2 id="华为认证体系与-Datacom-方向"><a href="#华为认证体系与-Datacom-方向" class="headerlink" title="华为认证体系与-Datacom-方向"></a>华为认证体系与 Datacom 方向</h2>
+<p>华为职业认证按能力层级划分为三级，覆盖 ICT 基础设施的各个技术领域：</p>
+<table>
+<thead>
+<tr>
+<th>级别</th>
+<th>全称</th>
+<th>定位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>HCIA</strong></td>
+<td>Huawei Certified ICT Associate（华为认证 ICT 工程师）</td>
+<td>工程师级。具备安装、配置、运行 ICT 设备并进行基础故障排除的能力</td>
+</tr>
+<tr>
+<td><strong>HCIP</strong></td>
+<td>Huawei Certified ICT Professional（华为认证 ICT 高级工程师）</td>
+<td>高级工程师级。面向中高级技术的实现与方案设计</td>
+</tr>
+<tr>
+<td><strong>HCIE</strong></td>
+<td>Huawei Certified ICT Expert（华为认证 ICT 专家）</td>
+<td>专家级。复杂场景下的方案设计与故障处理，通常包含笔试 + 实验（Lab）</td>
+</tr>
+</tbody>
+</table>
+<p>认证体系用「层 / 领域 / 方向」三个概念组织：层级是 HCIA→HCIP→HCIE，领域如 ICT 基础设施、云平台等，<strong>Datacom（数通）</strong> 就是 ICT 基础设施下最基础、也是报考人数最多的方向——它是学习路由交换、网络安全、WLAN、数据中心网络的共同起点。</p>
+<p>Datacom 方向常见的考试科目（部分已停止销售，实际以<a target="_blank" rel="noopener" href="https://e.huawei.com/cn/talent/cert/">华为人才在线官网</a>为准）：</p>
+<table>
+<thead>
+<tr>
+<th>考试代码</th>
+<th>科目</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>H12-811</strong></td>
+<td>HCIA-Datacom</td>
+<td>入门必选</td>
+</tr>
+<tr>
+<td>H12-821</td>
+<td>HCIP-Datacom-Core Technology</td>
+<td>HCIP 必选</td>
+</tr>
+<tr>
+<td>H12-831</td>
+<td>HCIP-Datacom-Advanced Routing &amp; Switching Technology</td>
+<td>HCIP 选考</td>
+</tr>
+<tr>
+<td>H12-841</td>
+<td>HCIP-Datacom-Campus Network Planning and Deployment</td>
+<td>HCIP 选考</td>
+</tr>
+<tr>
+<td>H12-893</td>
+<td>HCIP-Data Center Network</td>
+<td>HCIP 选考</td>
+</tr>
+<tr>
+<td>H12-851 / 861 / 871 / 881</td>
+<td>HCIP-Datacom 企业网络方案设计 / WAN / SD-WAN / 网络自动化开发</td>
+<td>已 EOS（停止销售）</td>
+</tr>
+<tr>
+<td>—</td>
+<td>HCIE-Datacom</td>
+<td>笔试 + 实验</td>
+</tr>
+</tbody>
+</table>
+<h2 id="HCIA-Datacom-V2-0-考试信息"><a href="#HCIA-Datacom-V2-0-考试信息" class="headerlink" title="HCIA-Datacom-V2-0-考试信息"></a>HCIA-Datacom V2.0 考试信息</h2>
+<p>以下数据取自华为官方《HCIA-Datacom V2.0 考试大纲》：</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>认证项目</td>
+<td>HCIA-Datacom</td>
+</tr>
+<tr>
+<td>考试代码</td>
+<td><strong>H12-811</strong></td>
+</tr>
+<tr>
+<td>考试名称</td>
+<td>HCIA-Datacom V2.0</td>
+</tr>
+<tr>
+<td>试题题型</td>
+<td>单选题、多选题、判断题、填空题、拖拽题</td>
+</tr>
+<tr>
+<td>语言</td>
+<td>中文 / 英文</td>
+</tr>
+<tr>
+<td>考试费用</td>
+<td>200 USD</td>
+</tr>
+<tr>
+<td>考试时长</td>
+<td><strong>90 min</strong></td>
+</tr>
+<tr>
+<td>通过分数 / 总分</td>
+<td><strong>600 / 1000</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>版本时间线</strong>（据《HCIA-Datacom V2.0 版本说明》）：</p>
+<ul>
+<li><strong>V2.0</strong> 于 2025 年 12 月 31 日发布，启用 V2.0 培训材料、实验手册及题库</li>
+<li><strong>V1.0</strong> 于 2026 年 6 月 30 日下线，新旧版本并存 6 个月</li>
+<li>也就是说：现在备考应直接按 <strong>V2.0</strong> 准备，不要再啃 V1.0 的旧资料</li>
+</ul>
+<p><strong>证书有效期</strong>：华为认证证书有效期为 <strong>3 年</strong>。在证书失效前，通过该认证对应的任一门考试，或通过该方向同级别/更高级别认证对应的任一门考试，即可刷新有效期。具体规则以官网最新公告为准。</p>
+<h2 id="考试大纲与分值占比"><a href="#考试大纲与分值占比" class="headerlink" title="考试大纲与分值占比"></a>考试大纲与分值占比</h2>
+<p>HCIA-Datacom V2.0 覆盖数通基础、数据中心网络基础与 WLAN 基础，官方给出的笔试知识点占比如下：</p>
+<table>
+<thead>
+<tr>
+<th>章节</th>
+<th>占比</th>
+<th>主要内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据通信网络基础</td>
+<td><strong>10%</strong></td>
+<td>数据通信网络、数通网络设备、数据通信过程、网络工程与网络工程师；网络参考模型；网络设备操作系统</td>
+</tr>
+<tr>
+<td>以太网技术基础</td>
+<td><strong>20%</strong></td>
+<td>以太网交换基础；VLAN 原理与配置；生成树原理与配置；以太网链路聚合</td>
+</tr>
+<tr>
+<td>IP 技术基础</td>
+<td><strong>25%</strong></td>
+<td>IP 地址与配置（含子网划分、ICMP、DHCP）；IP 路由基础；OSPF 原理与配置；IPv6 地址与配置</td>
+</tr>
+<tr>
+<td>网络安全与服务</td>
+<td><strong>15%</strong></td>
+<td>ACL；AAA；网络服务与应用（FTP / Telnet / SSH）；NAT</td>
+</tr>
+<tr>
+<td>数据中心网络基础</td>
+<td><strong>5%</strong></td>
+<td>数据中心演进历程、数据中心网络基础</td>
+</tr>
+<tr>
+<td>WLAN 技术基础</td>
+<td><strong>10%</strong></td>
+<td>WLAN 概述与关键技术、802.11 标准、组网架构、工作原理与配置</td>
+</tr>
+<tr>
+<td>网络运维与排障</td>
+<td><strong>10%</strong></td>
+<td>网络设备管理（SNMP / NETCONF / RESTCONF / iMaster NCE）；网络编程自动化（Python / Paramiko）；网络故障排除</td>
+</tr>
+<tr>
+<td>园区网络典型组网方案</td>
+<td><strong>5%</strong></td>
+<td>园区网络基本概念、项目实战</td>
+</tr>
+</tbody>
+</table>
+<p>可以看到 <strong>IP 技术基础 + 以太网技术基础 = 45%</strong>，是绝对重点；路由（静态路由、OSPF）和交换（VLAN、STP、链路聚合）必须吃透。本文后续的实验也正是围绕这两块展开。</p>
+<h2 id="V2-0-相比-V1-0-的主要变化"><a href="#V2-0-相比-V1-0-的主要变化" class="headerlink" title="V2-0-相比-V1-0-的主要变化"></a>V2.0 相比 V1.0 的主要变化</h2>
+<p>对着大纲复习时，最容易踩的坑是<strong>拿着 V1.0 的旧笔记背已经删掉的考点</strong>。V2.0 的主要变化：</p>
+<p><strong>新增</strong></p>
+<ul>
+<li><strong>网络设备操作系统（YunShan OS）</strong>：替代原来的「华为 VRP 介绍」</li>
+<li><strong>数据中心网络基础</strong>（5%），独立成章</li>
+<li><strong>网络故障排除</strong>，并入网络运维与排障</li>
+<li><strong>SSH / STelnet</strong>，替代原来的 TFTP / HTTP / DNS / NTP</li>
+<li><strong>NETCONF / RESTCONF</strong>，网络管理部分大幅加强</li>
+<li><strong>Paramiko</strong>，替代原来的 Telnetlib 做网络自动化</li>
+</ul>
+<p><strong>删除</strong></p>
+<ul>
+<li>广域网基础（PPP 等）</li>
+<li>IPv6 独立章节（基础内容已合并进「IP 地址与配置」）</li>
+<li>SDN 与自动化基础（原占 12%）</li>
+</ul>
+<p><strong>调整</strong></p>
+<ul>
+<li>WLAN 部分显著加强，新增 WLAN 技术基础</li>
+<li>园区网络典型组网方案权重下调</li>
+</ul>
+<blockquote>
+<p>一句话总结：<strong>从「设备配置」转向「设备配置 + 网络运维 + 一点自动化」</strong>。VRP 没有消失，只是官方教材改用 YunShan OS 的新交换机（CloudEngine S5755-H）来讲，命令体系一脉相承。</p>
+</blockquote>
+<h2 id="网络设备操作系统：YunShan-OS-与-VRP"><a href="#网络设备操作系统：YunShan-OS-与-VRP" class="headerlink" title="网络设备操作系统：YunShan-OS-与-VRP"></a>网络设备操作系统：YunShan OS 与 VRP</h2>
+<h3 id="什么是网络设备操作系统"><a href="#什么是网络设备操作系统" class="headerlink" title="什么是网络设备操作系统"></a>什么是网络设备操作系统</h3>
+<p>网络设备操作系统是安装在路由器、交换机、防火墙中的「管理大脑」，负责控制硬件运行、处理数据转发、支持网络协议、实现安全与访问控制，并提供配置与监控入口。它主要提供三类能力：</p>
+<ul>
+<li>统一的用户界面和管理界面</li>
+<li>控制平面功能，并定义转发平面的接口规范</li>
+<li>转发平面与控制平面之间的交互</li>
+</ul>
+<p>华为设备的操作系统有 <strong>VRP（Versatile Routing Platform，通用路由平台）</strong> 与 <strong>YunShan OS</strong> 两条线，前者用于较早期的 AR 路由器、S 系列交换机，后者用于新一代 CloudEngine 交换机。判断设备跑的是哪套系统，最直接的办法是看版本信息：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">&lt;HUAWEI&gt; display version</span><br><span class="line"></span><br><span class="line"># VRP 设备</span><br><span class="line">Huawei Versatile Routing Platform Software</span><br><span class="line">VRP (R) software, Version 5.170 (S5730 V200R024C00)</span><br><span class="line"></span><br><span class="line"># YunShan OS 设备</span><br><span class="line">Huawei YunShan OS</span><br><span class="line">Version 1.24.0.1 (S5700 V600R024C00)</span><br></pre></td></tr></table></figure>
+<p>两者的 CLI 结构、视图体系、配置命令基本一致，学会一套即可迁移。</p>
+<h3 id="登录网络设备的四种方式"><a href="#登录网络设备的四种方式" class="headerlink" title="登录网络设备的四种方式"></a>登录网络设备的四种方式</h3>
+<table>
+<thead>
+<tr>
+<th>方式</th>
+<th>连接</th>
+<th>适用场景</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Console</strong></td>
+<td>Console 线接设备 Console 口与 PC 的 COM 口</td>
+<td>首次上电配置、设备无法远程访问时的本地调试</td>
+</tr>
+<tr>
+<td><strong>Telnet</strong></td>
+<td>网络远程</td>
+<td>实验环境常见，明文传输</td>
+</tr>
+<tr>
+<td><strong>STelnet</strong></td>
+<td>网络远程</td>
+<td>基于 SSH，加密传输，生产环境首选</td>
+</tr>
+<tr>
+<td><strong>Web（HTTPS）</strong></td>
+<td>浏览器访问管理 IP</td>
+<td>图形化运维，功能覆盖不如命令行完整</td>
+</tr>
+</tbody>
+</table>
+<p>Console 登录的终端参数是固定的：<strong>传输速率 9600 bit/s、8 位数据位、1 位停止位、无校验、无流控</strong>。首次登录需要先设置登录密码（8–16 位），之后才会进入 <code>&lt;HUAWEI&gt;</code> 用户视图。</p>
+<p>Web 方式下，设备出厂缺省已开启 HTTPS 服务；部分交换机（如 S5755-H）缺省管理 IP 为 <code>192.168.1.253/24</code>、端口 <code>8443</code>，但<strong>不同型号和版本缺省值不同</strong>，需查对应产品文档。</p>
+<p>登录时系统会分配用户界面：<strong>Console 用户界面</strong>管 Console 登录，<strong>VTY（Virtual Type Terminal）用户界面</strong>管 Telnet/STelnet 登录，最多支持 21 个用户同时通过 VTY 访问（不同型号版本略有差异）。</p>
+<h3 id="命令行视图与提示符"><a href="#命令行视图与提示符" class="headerlink" title="命令行视图与提示符"></a>命令行视图与提示符</h3>
+<p>华为设备把命令按功能注册在不同视图下，配置某个功能要先进入对应视图：</p>
+<table>
+<thead>
+<tr>
+<th>视图</th>
+<th>提示符</th>
+<th>作用</th>
+<th>进入方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>用户视图</td>
+<td><code>&lt;HUAWEI&gt;</code></td>
+<td>查看运行状态、统计信息，执行 ping/telnet 等工具命令</td>
+<td>登录后默认所在</td>
+</tr>
+<tr>
+<td>系统视图</td>
+<td><code>[HUAWEI]</code></td>
+<td>配置系统参数，并进入其他功能视图</td>
+<td><code>system-view</code></td>
+</tr>
+<tr>
+<td>接口视图</td>
+<td><code>[HUAWEI-GE1/0/1]</code></td>
+<td>配置接口物理属性、链路层特性、IP 地址</td>
+<td><code>interface GE 1/0/1</code></td>
+</tr>
+<tr>
+<td>协议视图</td>
+<td><code>[HUAWEI-ospf-1]</code></td>
+<td>配置路由协议参数</td>
+<td><code>ospf 1</code></td>
+</tr>
+<tr>
+<td>协议区域视图</td>
+<td><code>[HUAWEI-ospf-1-area-0.0.0.0]</code></td>
+<td>配置 OSPF 区域</td>
+<td><code>area 0</code></td>
+</tr>
+</tbody>
+</table>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">&lt;HUAWEI&gt; system-view                  # 用户视图 → 系统视图</span><br><span class="line">[HUAWEI] interface GE 1/0/1           # 系统视图 → 接口视图</span><br><span class="line">[HUAWEI-GE1/0/1] ip address 192.168.1.1 24</span><br><span class="line">[HUAWEI-GE1/0/1] quit                 # 退回上一级视图</span><br><span class="line">[HUAWEI] ospf 1</span><br><span class="line">[HUAWEI-ospf-1] area 0</span><br><span class="line">[HUAWEI-ospf-1-area-0.0.0.0] return   # 直接返回用户视图</span><br><span class="line">&lt;HUAWEI&gt;</span><br></pre></td></tr></table></figure>
+<p><code>quit</code> 逐级退出，<code>return</code>（或 <code>Ctrl+Z</code>）直接回到用户视图。</p>
+<h3 id="命令的结构、级别与帮助"><a href="#命令的结构、级别与帮助" class="headerlink" title="命令的结构、级别与帮助"></a>命令的结构、级别与帮助</h3>
+<p>一条命令由<strong>命令字、关键字、参数名、参数值</strong>组成，之间用空格分隔。例如 <code>display ip interface GE1/0/1</code> 中，<code>display</code> 是命令字，<code>ip</code> 是关键字，<code>interface</code> 是参数名，<code>GE1/0/1</code> 是参数值。</p>
+<p>命令按权限分 4 级，用户也分 4 级，不同级别用户只能使用等于或低于自己级别的命令：</p>
+<table>
+<thead>
+<tr>
+<th>用户级别</th>
+<th>可用命令级别</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>参观级</td>
+<td>ping、tracert、telnet、部分 display 命令</td>
+</tr>
+<tr>
+<td>1</td>
+<td>参观级 + 监控级</td>
+<td>系统维护类，包括 display 等</td>
+</tr>
+<tr>
+<td>2</td>
+<td>参观 + 监控 + 配置级</td>
+<td>业务配置命令，如路由、各网络层次命令</td>
+</tr>
+<tr>
+<td>3</td>
+<td>全部（含管理级）</td>
+<td>文件系统、FTP、命令级别设置、debugging 等</td>
+</tr>
+</tbody>
+</table>
+<p>注意 <code>display current-configuration</code> 和 <code>display saved-configuration</code> 属于 <strong>3 级管理级</strong>，并不是所有 display 都是监控级。</p>
+<p>提高效率的几个技巧：</p>
+<ul>
+<li><strong><code>?</code> 在线帮助</strong>：<code>&lt;HUAWEI&gt; ?</code> 列出当前视图全部命令；<code>authentication-mode ?</code> 列出该位置的关键字；<code>ssh server timeout ?</code> 列出参数取值范围</li>
+<li><strong>Tab 补全</strong>：输入不完整关键字后按 Tab 自动补全；匹配不唯一时反复按 Tab 循环翻词</li>
+<li><strong>不完整关键字输入</strong>：能唯一匹配时可不输全，如 <code>d cu</code>、<code>dis cu</code> 等同 <code>display current-configuration</code>；不唯一会报 <code>Error: Ambiguous command</code></li>
+<li><strong><code>undo</code></strong>：几乎每条配置命令都有对应的 undo 命令，用于恢复缺省、禁用功能或删除配置</li>
+<li><strong>历史命令</strong>：<code>display history-command [ all-users ]</code> 查看，<code>↑</code>/<code>↓</code> 或 <code>Ctrl+P</code>/<code>Ctrl+N</code> 翻取，<code>reset history-command</code> 清除</li>
+</ul>
+<p>常见报错对照：</p>
+<table>
+<thead>
+<tr>
+<th>报错</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Error: Unrecognized command found at '^' position.</code></td>
+<td>命令或关键字不存在</td>
+</tr>
+<tr>
+<td><code>Error: Incomplete command found at '^' position.</code></td>
+<td>命令不完整</td>
+</tr>
+<tr>
+<td><code>Error: Ambiguous command found at '^' position.</code></td>
+<td>命令不唯一</td>
+</tr>
+<tr>
+<td><code>Error: Wrong parameter found at '^' position.</code></td>
+<td>参数类型错或取值越界</td>
+</tr>
+<tr>
+<td><code>Error: Too many parameters found at '^' position.</code></td>
+<td>参数过多</td>
+</tr>
+</tbody>
+</table>
+<h3 id="配置文件管理（考试高频）"><a href="#配置文件管理（考试高频）" class="headerlink" title="配置文件管理（考试高频）"></a>配置文件管理（考试高频）</h3>
+<p>配置文件是「能在设备上运行的命令行集合」。设备上的配置有四种形态，别混淆：</p>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>出厂配置</strong></td>
+<td>出厂自带的 <code>default.cfg</code></td>
+</tr>
+<tr>
+<td><strong>预置配置</strong></td>
+<td>启动时读取的 <code>*.defcfg</code>，用于初始化</td>
+</tr>
+<tr>
+<td><strong>当前配置</strong></td>
+<td>设备运行中正在生效的配置（在内存里，重启会丢）</td>
+</tr>
+<tr>
+<td><strong>下次启动的配置</strong></td>
+<td>用户指定的、下次启动时加载的配置文件</td>
+</tr>
+</tbody>
+</table>
+<p><strong>关键点：<code>save</code> 之前的配置只在内存里，重启就没了。</strong> 这是 HCIA 必考、也是新手最容易丢配置的地方。</p>
+<p>常用命令：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line"># 查看</span><br><span class="line">&lt;HUAWEI&gt; display current-configuration      # 当前生效的全部配置</span><br><span class="line">[HUAWEI] display this                       # 当前视图下生效的配置</span><br><span class="line">&lt;HUAWEI&gt; display startup                    # 本次 / 下次启动加载的配置文件</span><br><span class="line">&lt;HUAWEI&gt; display saved-configuration        # 下次启动时的配置内容</span><br><span class="line"></span><br><span class="line"># 保存与指定</span><br><span class="line">&lt;HUAWEI&gt; save                               # 保存当前配置到配置文件</span><br><span class="line">&lt;HUAWEI&gt; startup saved-configuration vrpcfg.zip   # 指定下次启动加载的配置文件</span><br><span class="line">&lt;HUAWEI&gt; reboot                             # 重启（会提示是否保存）</span><br><span class="line">&lt;HUAWEI&gt; reboot fast                        # 快速重启（不提示保存）</span><br><span class="line"></span><br><span class="line"># 清除</span><br><span class="line">&lt;HUAWEI&gt; reset saved-configuration          # 清除下次启动的配置文件（仅业务配置）</span><br><span class="line">&lt;HUAWEI&gt; reset factory-configuration        # 恢复出厂配置（清除范围更广，含堆叠配置）</span><br></pre></td></tr></table></figure>
+<p><code>reset saved-configuration</code> 与 <code>reset factory-configuration</code> 的区别常考：前者<strong>只清业务配置</strong>，后者恢复到出厂状态、清除范围更广（含堆叠配置、BIOS 密码、NETCONF 数据库文件等），但都不会清除下次启动的系统软件包、补丁、模块和 License。</p>
+<p>配置文件只能包含配置命令、视图切换命令、<code>#</code> 和 <code>quit</code>；<code>display</code>、<code>reset</code>、<code>save</code>、<code>ping</code> 这类维护命令写进去会报错但继续加载。扩展名必须是 <code>.zip</code>、<code>.cfg</code>、<code>.dat</code> 或 <code>.defcfg</code>，且必须放在存储器根目录。</p>
+<h3 id="文件系统与基础配置"><a href="#文件系统与基础配置" class="headerlink" title="文件系统与基础配置"></a>文件系统与基础配置</h3>
+<p>设备存储器的分工：</p>
+<table>
+<thead>
+<tr>
+<th>存储器</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SDRAM</td>
+<td>系统运行内存（相当于 PC 内存），断电丢失</td>
+</tr>
+<tr>
+<td>NVRAM</td>
+<td>存日志缓存，定时或写满后落盘到 Flash</td>
+</tr>
+<tr>
+<td><strong>Flash</strong></td>
+<td>非易失，存放系统软件、配置文件</td>
+</tr>
+<tr>
+<td>SD Card / USB</td>
+<td>外置扩展、升级与传输</td>
+</tr>
+</tbody>
+</table>
+<p>常见文件类型：系统软件 <code>.cc</code>、配置文件 <code>.cfg</code> / <code>.zip</code> / <code>.dat</code>、补丁文件 <code>.pat</code>。</p>
+<p>本地文件操作命令：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><span class="line">&lt;HUAWEI&gt; pwd                    # 查看当前目录</span><br><span class="line">&lt;HUAWEI&gt; dir                    # 列出目录下文件</span><br><span class="line">&lt;HUAWEI&gt; cd test                # 切换目录</span><br><span class="line">&lt;HUAWEI&gt; mkdir test             # 创建目录</span><br><span class="line">&lt;HUAWEI&gt; rmdir test             # 删除目录（必须为空目录）</span><br><span class="line">&lt;HUAWEI&gt; more vrpcfg.zip        # 查看文件内容</span><br><span class="line">&lt;HUAWEI&gt; copy vrpcfg.zip flash:/test/backup.zip</span><br><span class="line">&lt;HUAWEI&gt; move a.zip b.zip       # 移动 / 改名</span><br><span class="line">&lt;HUAWEI&gt; rename a.zip b.zip</span><br><span class="line">&lt;HUAWEI&gt; delete a.zip           # 删除（默认进回收站）</span><br><span class="line">&lt;HUAWEI&gt; undelete a.zip         # 从回收站恢复</span><br><span class="line">&lt;HUAWEI&gt; reset recycle-bin      # 清空回收站</span><br></pre></td></tr></table></figure>
+<p><code>delete</code> 不带 <code>/unreserved</code> 时文件进回收站可恢复；带 <code>/unreserved</code> 则<strong>不可恢复</strong>，操作前要想清楚。</p>
+<p>设备首次登录后必须完成的三件基础配置：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line"># 1. 设备名（缺省 HUAWEI）</span><br><span class="line">[HUAWEI] sysname R1</span><br><span class="line"></span><br><span class="line"># 2. 系统时间（出厂时间不可信，影响日志时间戳）</span><br><span class="line">&lt;HUAWEI&gt; clock timezone CST add 08:00:00</span><br><span class="line">&lt;HUAWEI&gt; clock datetime 2026-01-24 11:20:28</span><br><span class="line"></span><br><span class="line"># 3. 管理地址（全局唯一，便于远程运维）</span><br><span class="line">[HUAWEI] interface MEth 0/0/0</span><br><span class="line">[HUAWEI-MEth0/0/0] ip address 192.168.1.1 24</span><br><span class="line"></span><br><span class="line"># 或使用业务口做管理口（需先切换为三层模式）</span><br><span class="line">[HUAWEI] interface GE 1/0/1</span><br><span class="line">[HUAWEI-GE1/0/1] undo portswitch</span><br><span class="line">[HUAWEI-GE1/0/1] ip address 192.168.1.1 24</span><br></pre></td></tr></table></figure>
 <h2 id="HDLC接口地址借用配置"><a href="#HDLC接口地址借用配置" class="headerlink" title="HDLC接口地址借用配置"></a>HDLC接口地址借用配置</h2>
 <p class='item-img' data-src='/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260124150324038.png'><img src="/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260124150324038.png" alt="HDLC接口地址借用配置"></p>
 <h3 id="R1-配置（带注释）"><a href="#R1-配置（带注释）" class="headerlink" title="R1-配置（带注释）"></a>R1 配置（带注释）</h3>
@@ -103,6 +544,11 @@ document.addEventListener("pjax:complete", reset);reset()})</script><meta name="
 <h3 id="以太网链路聚合（静态LACP模式）"><a href="#以太网链路聚合（静态LACP模式）" class="headerlink" title="以太网链路聚合（静态LACP模式）"></a>以太网链路聚合（静态LACP模式）</h3>
 <p class='item-img' data-src='/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260128163831355.png'><img src="/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260128163831355.png" alt="以太网链路聚合（静态LACP模式）"></p>
 <h2 id="vlan配置"><a href="#vlan配置" class="headerlink" title="vlan配置"></a>vlan配置</h2>
+<blockquote>
+<p><strong>原理速记</strong>：VLAN（Virtual LAN，虚拟局域网）在二层把一个物理交换网络切分成多个逻辑广播域——<strong>隔离广播、提升安全、组网更灵活</strong>。一个 VLAN 内的主机可以直接二层互通，跨 VLAN 必须经过三层设备。</p>
+<p>端口类型四种：<code>access</code>（接终端）、<code>trunk</code>（交换机互联，打 Tag）、<code>hybrid</code>（可自定义 Tag/Untag）、<code>dot1q-tunnel</code>（QinQ 隧道）。划分方式可基于端口、MAC 地址、子网等，其中<strong>基于端口最常见</strong>。</p>
+<p>跨 VLAN 通信三条路：① 路由器上每个 VLAN 一个物理接口（不常用）；② 单臂路由（子接口 + 802.1Q 封装）；③ 三层交换机 <code>VLANIF</code>（生产环境主流）。下面的实验覆盖了全部三种，以及 VLAN 聚合、MUX-VLAN、QinQ 等高级特性。</p>
+</blockquote>
 <h3 id="Mac表老化时间"><a href="#Mac表老化时间" class="headerlink" title="Mac表老化时间"></a>Mac表老化时间</h3>
 <blockquote>
 <p><strong>MAC地址表项的老化时间</strong>默认是<strong>5分钟</strong>（300秒），可以通过命令<code>mac-address aging-time</code>进行修改。老化时间的取值范围是0到1000000秒，其中0表示动态MAC地址表项不老化。如果在设定的老化时间内没有更新，MAC地址表项将被删除。</p>
@@ -164,6 +610,51 @@ document.addEventListener("pjax:complete", reset);reset()})</script><meta name="
 <p class='item-img' data-src='/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260205144409797.png'><img src="/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260205144409797.png" alt="项目一：单臂路由+telnet+速率双工1"></p>
 <p class='item-img' data-src='/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260205144439481.png'><img src="/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260205144439481.png" alt="项目一：单臂路由+telnet+速率双工2"></p>
 <h2 id="以太网交换安全"><a href="#以太网交换安全" class="headerlink" title="以太网交换安全"></a>以太网交换安全</h2>
+<blockquote>
+<p><strong>原理速记</strong>：园区二层网络面临的典型威胁是<strong>广播风暴、MAC 地址攻击（泛洪/欺骗/漂移）、IP 欺骗、私接设备</strong>。华为交换机对应的防护手段如下：</p>
+<table>
+<thead>
+<tr>
+<th>防护技术</th>
+<th>解决的问题</th>
+<th>关键机制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>端口隔离</strong></td>
+<td>同一 VLAN 内用户互访</td>
+<td>把端口划入隔离组，组内二层隔离、组外正常</td>
+</tr>
+<tr>
+<td><strong>MAC 地址表安全</strong></td>
+<td>非法 MAC 占用表项</td>
+<td>静态 MAC 绑定、黑洞 MAC 丢弃、限制学习数量</td>
+</tr>
+<tr>
+<td><strong>端口安全</strong></td>
+<td>端口被私接多台设备</td>
+<td>限制学习 MAC 数、绑定安全 MAC（动态/静态/Sticky）</td>
+</tr>
+<tr>
+<td><strong>MAC 地址漂移</strong></td>
+<td>环路或仿冒导致表项跳变</td>
+<td>检测漂移并告警/阻断，配合 STP 使用</td>
+</tr>
+<tr>
+<td><strong>流量抑制 / 风暴控制</strong></td>
+<td>广播、组播、未知单播泛洪</td>
+<td>按端口对三类报文限速或丢弃</td>
+</tr>
+<tr>
+<td><strong>IPSG</strong></td>
+<td>IP 地址仿冒（源 IP 欺骗）</td>
+<td>依据 DHCP Snooping 绑定表校验源 IP+MAC</td>
+</tr>
+</tbody>
+</table>
+<p>这些技术的配置都以「先建表、再绑定、后使能」为主线，实验里逐个验证即可。</p>
+</blockquote>
 <h3 id="以太网交换安全-端口隔离"><a href="#以太网交换安全-端口隔离" class="headerlink" title="以太网交换安全-端口隔离"></a>以太网交换安全-端口隔离</h3>
 <p class='item-img' data-src='/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260130111118091.png'><img src="/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260130111118091.png" alt="以太网交换安全-端口隔离"></p>
 <h3 id="以太网交换安全-MAC地址表安全-静态和黑洞MAC"><a href="#以太网交换安全-MAC地址表安全-静态和黑洞MAC" class="headerlink" title="以太网交换安全-MAC地址表安全-静态和黑洞MAC"></a>以太网交换安全-MAC地址表安全-静态和黑洞MAC</h3>
@@ -320,9 +811,73 @@ document.addEventListener("pjax:complete", reset);reset()})</script><meta name="
 <p class='item-img' data-src='/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260206164104014.png'><img src="/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260206164104014.png" alt="数通综合实验项目1（VLAN、Static）-拓扑图"></p>
 <p class='item-img' data-src='/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260206170043980.png'><img src="/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260206170043980.png" alt="数通综合实验项目1（VLAN、Static）-命令配置1"></p>
 <p class='item-img' data-src='/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260206170305276.png'><img src="/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260206170305276.png" alt="数通综合实验项目1（VLAN、Static）-命令配置2"></p>
+<h3 id="网络综合实验1-IP编址及静态路由"><a href="#网络综合实验1-IP编址及静态路由" class="headerlink" title="网络综合实验1-IP编址及静态路由"></a>网络综合实验1-IP编址及静态路由</h3>
+<p class='item-img' data-src='/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260207111920865.png'><img src="/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260207111920865.png" alt="网络综合实验1-IP编址及静态路由-拓扑图"></p>
+<p class='item-img' data-src='/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260207113023661.png'><img src="/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260207113023661.png" alt="网络综合实验1-IP编址及静态路由-配置1"></p>
+<p class='item-img' data-src='/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260207113109937.png'><img src="/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260207113109937.png" alt="网络综合实验1-IP编址及静态路由-配置2"></p>
+<h3 id="综合汇总VLAN、单臂路由、静态路由、Telnet"><a href="#综合汇总VLAN、单臂路由、静态路由、Telnet" class="headerlink" title="综合汇总VLAN、单臂路由、静态路由、Telnet"></a>综合汇总VLAN、单臂路由、静态路由、Telnet</h3>
+<p class='item-img' data-src='/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260207144318429.png'><img src="/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260207144318429.png" alt="综合汇总VLAN、单臂路由、静态路由、Telnet-拓扑图"></p>
+<p class='item-img' data-src='/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260207150057857.png'><img src="/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260207150057857.png" alt="综合汇总VLAN、单臂路由、静态路由、Telnet-配置"></p>
+<h3 id="综合实验-链路聚合、VLAN、单臂路由、静态路由、Telnet"><a href="#综合实验-链路聚合、VLAN、单臂路由、静态路由、Telnet" class="headerlink" title="综合实验-链路聚合、VLAN、单臂路由、静态路由、Telnet"></a>综合实验-链路聚合、VLAN、单臂路由、静态路由、Telnet</h3>
+<p class='item-img' data-src='/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260207173717103.png'><img src="/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/image-20260207173717103.png" alt="综合实验-链路聚合、VLAN、单臂路由、静态路由、Telnet-拓扑图"></p>
+<h2 id="学习资源与备考建议"><a href="#学习资源与备考建议" class="headerlink" title="学习资源与备考建议"></a>学习资源与备考建议</h2>
+<h3 id="官方「四件套」"><a href="#官方「四件套」" class="headerlink" title="官方「四件套」"></a>官方「四件套」</h3>
+<p>备考 HCIA-Datacom V2.0 只需要认准这四份官方资料，其余第三方资料都是它们的衍生：</p>
+<table>
+<thead>
+<tr>
+<th>资料</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>HCIA-Datacom V2.0 考试大纲</strong></td>
+<td>划定考点范围与分值占比，复习的「地图」</td>
+</tr>
+<tr>
+<td><strong>HCIA-Datacom V2.0 培训教材</strong></td>
+<td>知识点讲解，按章节顺序过一遍</td>
+</tr>
+<tr>
+<td><strong>HCIA-Datacom V2.0 实验手册</strong></td>
+<td>配合 eNSP 做实验，命令行必须亲手敲</td>
+</tr>
+<tr>
+<td><strong>HCIA-Datacom V2.0 版本说明</strong></td>
+<td>查 V1.0→V2.0 的增删，避免背到已下线的考点</td>
+</tr>
+</tbody>
+</table>
+<p>辅助资料：<strong>产品文档</strong>（AR 系列接入路由器、S5700 交换机、USG6000 系列）用于查具体型号的命令与缺省值——教材给的是通用命令，真机/型号相关的细节以产品文档为准。</p>
+<h3 id="实验环境"><a href="#实验环境" class="headerlink" title="实验环境"></a>实验环境</h3>
+<ul>
+<li><strong>eNSP</strong>：免费，能覆盖 HCIA 的绝大多数实验（VLAN、STP、链路聚合、静态路由、RIP、OSPF、ACL、NAT、WLAN 部分受限）</li>
+<li><strong>真机</strong>：AR 路由器 + S 系列交换机，Console 线连 PC 的 COM 口，终端参数 9600-8-N-1</li>
+<li>实验原则：<strong>先看拓扑图想清楚数据流向，再敲命令，最后用 <code>display</code> 命令逐项验证</strong>。本文后面的每个实验截图都是按「拓扑 → 配置 → 验证」三步记录的</li>
+</ul>
+<h3 id="复习顺序建议"><a href="#复习顺序建议" class="headerlink" title="复习顺序建议"></a>复习顺序建议</h3>
+<ol>
+<li>先过一遍<strong>考试大纲</strong>，把 8 个章节的占比写在纸上，明确 45% 在 IP 和以太网</li>
+<li>按「数据通信基础 → 以太网交换 → IP 与路由 → 安全与服务 → 运维排障」的顺序看教材，每章配实验</li>
+<li>交换部分重点：<strong>VLAN 三种跨 VLAN 通信方式、STP 选举与收敛、链路聚合手工/LACP 两种模式</strong></li>
+<li>路由部分重点：<strong>路由表三要素（目的网段/出接口/下一跳）、优先级与度量、静态路由的等价/浮动/递归、OSPF 邻居建立与 DR 选举</strong></li>
+<li>考前用真题/题库查漏，重点补 <strong>DHCP、ACL、NAT、IPv6</strong> 这类「必考但实验少」的点</li>
+</ol>
+<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2>
+<ul>
+<li>华为《HCIA-Datacom V2.0 考试大纲》（2025-12-30）</li>
+<li>华为《HCIA-Datacom V2.0 版本说明》（2025-12-30）</li>
+<li>华为《HCIA-Datacom V2.0 培训教材》《HCIA-Datacom V2.0 实验手册》</li>
+<li>华为产品文档：AR 系列接入路由器、S5700 交换机、USG6000 系列</li>
+<li><a target="_blank" rel="noopener" href="https://e.huawei.com/cn/talent/cert/">华为人才在线 · 职业认证</a>（考试科目、费用、有效期等以官网最新公告为准）</li>
+</ul>
+<blockquote>
+<p>说明：考试代码、题型、费用、时长、通过分数、知识点占比均取自上述官方大纲原文；证书有效期与重认证规则会调整，报名前请再核对一次官网。</p>
+</blockquote>
 <hr>
 <p><strong>文章作者:</strong> [<a href="https://yjh021.github.io/">Blue Eagle</a>]</p>
 <p><strong>文章链接:</strong> [<a href="https://yjh021.github.io/2026/01/24/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E5%9F%BA%E7%A1%80/">https://yjh021.github.io/2026/01/24/华为认证基础/</a>]</p>
 <p><strong>版权声明:</strong> 本博客所有文章除特别声明外，均采用 <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来自 [<a href="https://yjh021.github.io/">Blue Eagle</a>]</p>
 <hr>
-<div id="paginator"></div></div><div id="post-footer"><div id="pages" style="justify-content: flex-end"><div class="footer-link" style="width: 50%;right:1px;border-left:1px #fe2 solid"><a href="/2025/12/16/GitHub%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/">GitHub使用教程 上一篇 →</a></div></div></div></div><div class="bottom-btn"><div><a class="i-top" id="to-top" onClick="scrolls.scrolltop();" title="回到顶部" style="opacity: 0; display: none;">∧ </a><a class="i-index" id="to-index" href="#toc-div" title="文章目录">≡</a><a class="i-color" id="color-mode" onClick="colorMode.change()" title="切换主题"></a></div></div></article><aside><div id="about"><a href="/" id="logo"><img src="https://ak.hypergryph.com/assets/index/images/ak/pc/faction/1.png" alt="Logo"></a><h1 id="Dr"><a href="/">Blue Eagle</a></h1><div id="description"><p>Blue Eagle的技术博客 | 专注Web全栈开发、JavaScript、MySQL、Python实战教程。分享Hexo博客搭建、前端框架、后端API开发、数据库优化及编程技巧。提供高质量技术文章和项目经验分享。</p></div></div><div id="aside-block"><div id="toc-div"><h1>目录</h1><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link"><span class="toc-number">1.</span> <span class="toc-text">华为认证基础</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8D%8E%E4%B8%BAvrp%E7%B3%BB%E7%BB%9F%E5%9F%BA%E7%A1%80"><span class="toc-number">1.1.</span> <span class="toc-text">华为vrp系统基础</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#HDLC%E6%8E%A5%E5%8F%A3%E5%9C%B0%E5%9D%80%E5%80%9F%E7%94%A8%E9%85%8D%E7%BD%AE"><span class="toc-number">1.2.</span> <span class="toc-text">HDLC接口地址借用配置</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#R1-%E9%85%8D%E7%BD%AE%EF%BC%88%E5%B8%A6%E6%B3%A8%E9%87%8A%EF%BC%89"><span class="toc-number">1.2.1.</span> <span class="toc-text">R1 配置（带注释）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#R2-%E9%85%8D%E7%BD%AE%EF%BC%88%E5%B8%A6%E6%B3%A8%E9%87%8A%EF%BC%89"><span class="toc-number">1.2.2.</span> <span class="toc-text">R2 配置（带注释）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9F%A5%E7%9C%8B%E5%91%BD%E4%BB%A4%EF%BC%88%E5%B8%A6%E6%B3%A8%E9%87%8A%EF%BC%89"><span class="toc-number">1.2.3.</span> <span class="toc-text">查看命令（带注释）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88"><span class="toc-number">1.3.</span> <span class="toc-text">链路聚合</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88%E7%AE%80%E4%BB%8B"><span class="toc-number">1.3.1.</span> <span class="toc-text">链路聚合简介</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88%E7%9B%AE%E7%9A%84"><span class="toc-number">1.3.2.</span> <span class="toc-text">链路聚合目的</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88%E4%B8%BB%E8%A6%81%E6%9C%89%E4%BB%A5%E4%B8%8B%E4%B8%89%E4%B8%AA%E4%BC%98%E5%8A%BF"><span class="toc-number">1.3.3.</span> <span class="toc-text">链路聚合主要有以下三个优势</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88%EF%BC%88%E6%89%8B%E5%B7%A5%E6%A8%A1%E5%BC%8F%EF%BC%89"><span class="toc-number">1.3.4.</span> <span class="toc-text">以太网链路聚合（手工模式）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%89%E5%B1%82%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88%E9%85%8D%E7%BD%AE"><span class="toc-number">1.3.5.</span> <span class="toc-text">三层链路聚合配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88%EF%BC%88%E9%9D%99%E6%80%81LACP%E6%A8%A1%E5%BC%8F%EF%BC%89"><span class="toc-number">1.3.6.</span> <span class="toc-text">以太网链路聚合（静态LACP模式）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#vlan%E9%85%8D%E7%BD%AE"><span class="toc-number">1.4.</span> <span class="toc-text">vlan配置</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Mac%E8%A1%A8%E8%80%81%E5%8C%96%E6%97%B6%E9%97%B4"><span class="toc-number">1.4.1.</span> <span class="toc-text">Mac表老化时间</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#vlan%E9%85%8D%E7%BD%AE%E5%91%BD%E4%BB%A4"><span class="toc-number">1.4.2.</span> <span class="toc-text">vlan配置命令</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#vlan%E7%AB%AF%E5%8F%A3%E7%B1%BB%E5%9E%8B"><span class="toc-number">1.4.3.</span> <span class="toc-text">vlan端口类型</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%8C%E5%B1%82%E4%BA%A4%E6%8D%A2%E6%9C%BA%E5%88%92%E5%88%86vlan%E7%BB%83%E4%B9%A0-access"><span class="toc-number">1.4.4.</span> <span class="toc-text">二层交换机划分vlan练习-access</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#vlan%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%E4%BA%8C%E5%B1%82%E4%BA%A4%E6%8D%A2%E6%9C%BA-trunk"><span class="toc-number">1.4.5.</span> <span class="toc-text">vlan基础配置二层交换机-trunk</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#vlan%E7%9A%84%E6%B7%B7%E5%90%88%E7%AB%AF%E5%8F%A3%E9%85%8D%E7%BD%AE"><span class="toc-number">1.4.6.</span> <span class="toc-text">vlan的混合端口配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%85%8D%E7%BD%AE%E5%9F%BA%E4%BA%8EMAC%E5%9C%B0%E5%9D%80%E5%88%92%E5%88%86VLAN"><span class="toc-number">1.4.7.</span> <span class="toc-text">配置基于MAC地址划分VLAN</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#hybrid%E6%8E%A5%E5%8F%A3%E7%9A%84%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE"><span class="toc-number">1.4.8.</span> <span class="toc-text">hybrid接口的基础配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E5%9F%BA%E6%9C%AC%E7%89%B9%E6%80%A7%E5%AE%9E%E9%AA%8C"><span class="toc-number">1.4.9.</span> <span class="toc-text">VLAN基本特性实验</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E9%97%B4%E9%80%9A%E4%BF%A1%E2%80%93%E8%B7%AF%E7%94%B1%E5%99%A8%E4%B8%8A%E6%AF%8F%E4%B8%AAvlan%E4%B8%80%E4%B8%AA%E7%89%A9%E7%90%86%E8%BF%9E%E6%8E%A5-%E4%B8%8D%E5%B8%B8%E7%94%A8"><span class="toc-number">1.4.10.</span> <span class="toc-text">VLAN间通信–路由器上每个vlan一个物理连接(不常用)</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E9%97%B4%E9%80%9A%E4%BF%A1%E2%80%93%E5%8D%95%E8%87%82%E8%B7%AF%E7%94%B1"><span class="toc-number">1.4.11.</span> <span class="toc-text">VLAN间通信–单臂路由</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%89%E5%B1%82%E4%BA%A4%E6%8D%A2%E6%9C%BA%E2%80%93VLANif%E9%85%8D%E7%BD%AE%E6%A1%88%E4%BE%8B"><span class="toc-number">1.4.12.</span> <span class="toc-text">三层交换机–VLANif配置案例</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E9%97%B4%E8%B7%AF%E7%94%B1%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C"><span class="toc-number">1.4.13.</span> <span class="toc-text">VLAN间路由综合实验</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E8%81%9A%E5%90%88%E9%85%8D%E7%BD%AE%E6%A1%88%E4%BE%8B"><span class="toc-number">1.4.14.</span> <span class="toc-text">VLAN聚合配置案例</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E9%AB%98%E7%BA%A7%E6%8A%80%E6%9C%AF-VLAN%E8%81%9A%E5%90%88%E7%BB%BC%E5%90%88%E9%85%8D%E7%BD%AE"><span class="toc-number">1.4.15.</span> <span class="toc-text">VLAN高级技术-VLAN聚合综合配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E9%AB%98%E7%BA%A7%E6%8A%80%E6%9C%AF-MUX-VLAN%E9%85%8D%E7%BD%AE%E6%A1%88%E4%BE%8B"><span class="toc-number">1.4.16.</span> <span class="toc-text">VLAN高级技术-MUX-VLAN配置案例</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E9%AB%98%E7%BA%A7%E6%8A%80%E6%9C%AF-%E5%9F%BA%E6%9C%ACQinQ"><span class="toc-number">1.4.17.</span> <span class="toc-text">VLAN高级技术-基本QinQ</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E9%AB%98%E7%BA%A7%E6%8A%80%E6%9C%AF-%E7%81%B5%E6%B4%BBQinQ"><span class="toc-number">1.4.18.</span> <span class="toc-text">VLAN高级技术-灵活QinQ</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN-%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88%E5%AE%9E%E9%AA%8C"><span class="toc-number">1.4.19.</span> <span class="toc-text">VLAN+链路聚合实验</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E9%97%B4%E8%B7%AF%E7%94%B1-%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88"><span class="toc-number">1.4.20.</span> <span class="toc-text">VLAN间路由+链路聚合</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A1%B9%E7%9B%AE%E4%B8%80%EF%BC%9A%E5%8D%95%E8%87%82%E8%B7%AF%E7%94%B1-telnet-%E9%80%9F%E7%8E%87%E5%8F%8C%E5%B7%A5"><span class="toc-number">1.4.21.</span> <span class="toc-text">项目一：单臂路由+telnet+速率双工</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E5%AE%89%E5%85%A8"><span class="toc-number">1.5.</span> <span class="toc-text">以太网交换安全</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E5%AE%89%E5%85%A8-%E7%AB%AF%E5%8F%A3%E9%9A%94%E7%A6%BB"><span class="toc-number">1.5.1.</span> <span class="toc-text">以太网交换安全-端口隔离</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E5%AE%89%E5%85%A8-MAC%E5%9C%B0%E5%9D%80%E8%A1%A8%E5%AE%89%E5%85%A8-%E9%9D%99%E6%80%81%E5%92%8C%E9%BB%91%E6%B4%9EMAC"><span class="toc-number">1.5.2.</span> <span class="toc-text">以太网交换安全-MAC地址表安全-静态和黑洞MAC</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E6%9C%BA%E5%AE%89%E5%85%A8-MAC%E5%9C%B0%E5%9D%80%E8%A1%A8%E5%AE%89%E5%85%A8%E9%85%8D%E7%BD%AE"><span class="toc-number">1.5.3.</span> <span class="toc-text">以太网交换机安全-MAC地址表安全配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E5%AE%89%E5%85%A8-%E7%AB%AF%E5%8F%A3%E5%AE%89%E5%85%A8-%E5%AE%89%E5%85%A8%E5%8A%A8%E6%80%81MAC"><span class="toc-number">1.5.4.</span> <span class="toc-text">以太网交换安全-端口安全-安全动态MAC</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E5%AE%89%E5%85%A8-MAC%E5%9C%B0%E5%9D%80%E6%BC%82%E7%A7%BB%E9%85%8D%E7%BD%AE"><span class="toc-number">1.5.5.</span> <span class="toc-text">以太网交换安全-MAC地址漂移配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E5%AE%89%E5%85%A8-%E6%B5%81%E9%87%8F%E6%8A%91%E5%88%B6"><span class="toc-number">1.5.6.</span> <span class="toc-text">以太网交换安全-流量抑制</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E5%AE%89%E5%85%A8-%E9%A3%8E%E6%9A%B4%E6%8E%A7%E5%88%B6"><span class="toc-number">1.5.7.</span> <span class="toc-text">以太网交换安全-风暴控制</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E5%AE%89%E5%85%A8-IPSG%E9%85%8D%E7%BD%AE"><span class="toc-number">1.5.8.</span> <span class="toc-text">以太网交换安全-IPSG配置</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#IP%E8%B7%AF%E7%94%B1%E9%85%8D%E7%BD%AE"><span class="toc-number">1.6.</span> <span class="toc-text">IP路由配置</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%9D%99%E6%80%81%E8%B7%AF%E7%94%B1%E9%85%8D%E7%BD%AE%E4%B8%BE%E4%BE%8B"><span class="toc-number">1.6.1.</span> <span class="toc-text">静态路由配置举例</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#IP%E8%B7%AF%E7%94%B1%E5%9F%BA%E7%A1%80-%E9%9D%99%E6%80%81%E8%B7%AF%E7%94%B1-%E7%AD%89%E4%BB%B7%E8%B7%AF%E7%94%B1"><span class="toc-number">1.6.2.</span> <span class="toc-text">IP路由基础-静态路由-等价路由</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#IP%E8%B7%AF%E7%94%B1%E5%9F%BA%E7%A1%80-%E9%9D%99%E6%80%81%E8%B7%AF%E7%94%B1-%E6%B5%AE%E5%8A%A8%E8%B7%AF%E7%94%B1"><span class="toc-number">1.6.3.</span> <span class="toc-text">IP路由基础-静态路由-浮动路由</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#IP%E8%B7%AF%E7%94%B1%E5%9F%BA%E7%A1%80-%E9%9D%99%E6%80%81%E8%B7%AF%E7%94%B1-%E8%B7%AF%E7%94%B1%E9%80%92%E5%BD%92"><span class="toc-number">1.6.4.</span> <span class="toc-text">IP路由基础-静态路由-路由递归</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#IP%E8%B7%AF%E7%94%B1%E5%9F%BA%E7%A1%80-%E7%BC%BA%E7%9C%81%E8%B7%AF%E7%94%B1%E9%85%8D%E7%BD%AE"><span class="toc-number">1.6.5.</span> <span class="toc-text">IP路由基础-缺省路由配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#IP%E8%B7%AF%E7%94%B1%E5%9F%BA%E7%A1%80-%E8%B7%AF%E7%94%B1%E4%BC%98%E9%80%89-%E9%9D%99%E6%80%81%E5%92%8C%E7%BC%BA%E7%9C%81%E8%B7%AF%E7%94%B1"><span class="toc-number">1.6.6.</span> <span class="toc-text">IP路由基础-路由优选-静态和缺省路由</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%B7%AF%E7%94%B1%E4%BF%A1%E6%81%AF%E5%8D%8F%E8%AE%AE-RIP"><span class="toc-number">1.6.7.</span> <span class="toc-text">路由信息协议-RIP</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86"><span class="toc-number">1.6.7.1.</span> <span class="toc-text">工作原理</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#RIP%E5%8D%8F%E8%AE%AE%E5%9F%BA%E6%9C%AC%E9%85%8D%E7%BD%AE"><span class="toc-number">1.6.7.2.</span> <span class="toc-text">RIP协议基本配置</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#RIP%E7%8E%AF%E8%B7%AF"><span class="toc-number">1.6.7.3.</span> <span class="toc-text">RIP环路</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#RIP%E8%AE%A4%E8%AF%81-%E6%8A%91%E5%88%B6%E6%8E%A5%E5%8F%A3"><span class="toc-number">1.6.7.4.</span> <span class="toc-text">RIP认证+抑制接口</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#RIP%E8%B7%AF%E7%94%B1%E4%B8%8D%E5%90%8C%E7%89%88%E6%9C%AC%E9%85%8D%E7%BD%AE"><span class="toc-number">1.6.7.5.</span> <span class="toc-text">RIP路由不同版本配置</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%9D%99%E6%80%81%E8%B7%AF%E7%94%B1-%E4%B8%8D%E5%90%8C%E4%BA%A4%E6%8D%A2%E6%9C%BA%E4%B8%8D%E5%90%8CVLAN%E4%BA%92%E9%80%9A"><span class="toc-number">1.6.8.</span> <span class="toc-text">静态路由-不同交换机不同VLAN互通</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A1%B9%E7%9B%AE%E4%B8%89%EF%BC%9ARIP%E5%92%8C%E9%9D%99%E6%80%81%E8%B7%AF%E7%94%B1%E5%8F%8A%E8%B7%AF%E7%94%B1%E5%BC%95%E5%85%A5"><span class="toc-number">1.6.9.</span> <span class="toc-text">项目三：RIP和静态路由及路由引入</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C%E8%80%83%E8%AF%95%E9%A2%98%E7%9B%AE%E2%80%93%E7%AE%80%EF%BC%88Static%EF%BC%89"><span class="toc-number">1.6.10.</span> <span class="toc-text">综合实验考试题目–简（Static）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C%E8%80%83%E8%AF%95%E9%A2%98%E7%9B%AE"><span class="toc-number">1.6.11.</span> <span class="toc-text">综合实验考试题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%95%B0%E9%80%9A%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C%E9%A1%B9%E7%9B%AE1%EF%BC%88VLAN%E3%80%81Static%EF%BC%89"><span class="toc-number">1.6.12.</span> <span class="toc-text">数通综合实验项目1（VLAN、Static）</span></a></li></ol></li></ol></li></ol></div></div><footer><nobr><span class="icp-title">©</span><span class="icp-content">2025 Blue Eagle All rights reserved.</span></nobr><br><nobr>构建自 <a target="_blank" rel="noopener" href="http://hexo.io">Hexo</a></nobr><wbr><nobr> 使用主题 <a target="_blank" rel="noopener" href="https://github.com/Yue-plus/hexo-theme-arknights">Arknights</a></nobr><wbr><nobr> 主题作者 <a target="_blank" rel="noopener" href="https://github.com/Yue-plus">Yue_plus</a></nobr></footer></aside></main><canvas id="canvas-dust"></canvas></body></html>
+<div id="paginator"></div></div><div id="post-footer"><div id="pages"><div class="footer-link" style="width: 50%;text-align:right;border-right:1px #fe2 solid"><a href="/2026/03/09/%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E6%AD%A3%E5%BC%8F%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0-%E7%90%86%E8%AE%BA-%E5%AE%9E%E9%AA%8C%E5%85%A8%E8%A7%A3%E7%B3%BB%E5%88%97/">← Next 华为认证正式课程笔记|理论+实验全解系列</a></div><div class="footer-link" style="width: 50%;right:1px;border-left:1px #fe2 solid"><a href="/2025/12/16/GitHub%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/">GitHub使用教程 Prev →</a></div></div></div></div><div class="bottom-btn"><div><a class="i-top" id="to-top" onClick="scrolls.scrolltop();" title="To Top" style="opacity: 0; display: none;">∧ </a><a class="i-index" id="to-index" href="#toc-div" title="To Catalog">≡</a><a class="i-color" id="color-mode" onClick="colorMode.change()" title="Change Theme"></a></div></div></article><aside><div id="about"><a href="/" id="logo"><img src="https://ak.hypergryph.com/assets/index/images/ak/pc/faction/1.png" alt="Logo"></a><h1 id="Dr"><a href="/">Blue Eagle</a></h1><div id="description"><p>Blue Eagle的技术博客 | 专注Web全栈开发、JavaScript、MySQL、Python实战教程。分享Hexo博客搭建、前端框架、后端API开发、数据库优化及编程技巧。提供高质量技术文章和项目经验分享。</p></div></div><div id="aside-block"><div id="toc-div"><h1>Catalog</h1><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link"><span class="toc-number">1.</span> <span class="toc-text">华为认证基础</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8D%8E%E4%B8%BA%E8%AE%A4%E8%AF%81%E4%BD%93%E7%B3%BB%E4%B8%8E-Datacom-%E6%96%B9%E5%90%91"><span class="toc-number">1.1.</span> <span class="toc-text">华为认证体系与 Datacom 方向</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#HCIA-Datacom-V2-0-%E8%80%83%E8%AF%95%E4%BF%A1%E6%81%AF"><span class="toc-number">1.2.</span> <span class="toc-text">HCIA-Datacom V2.0 考试信息</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B2%E4%B8%8E%E5%88%86%E5%80%BC%E5%8D%A0%E6%AF%94"><span class="toc-number">1.3.</span> <span class="toc-text">考试大纲与分值占比</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#V2-0-%E7%9B%B8%E6%AF%94-V1-0-%E7%9A%84%E4%B8%BB%E8%A6%81%E5%8F%98%E5%8C%96"><span class="toc-number">1.4.</span> <span class="toc-text">V2.0 相比 V1.0 的主要变化</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%EF%BC%9AYunShan-OS-%E4%B8%8E-VRP"><span class="toc-number">1.5.</span> <span class="toc-text">网络设备操作系统：YunShan OS 与 VRP</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%80%E4%B9%88%E6%98%AF%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F"><span class="toc-number">1.5.1.</span> <span class="toc-text">什么是网络设备操作系统</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%99%BB%E5%BD%95%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E7%9A%84%E5%9B%9B%E7%A7%8D%E6%96%B9%E5%BC%8F"><span class="toc-number">1.5.2.</span> <span class="toc-text">登录网络设备的四种方式</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%91%BD%E4%BB%A4%E8%A1%8C%E8%A7%86%E5%9B%BE%E4%B8%8E%E6%8F%90%E7%A4%BA%E7%AC%A6"><span class="toc-number">1.5.3.</span> <span class="toc-text">命令行视图与提示符</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%91%BD%E4%BB%A4%E7%9A%84%E7%BB%93%E6%9E%84%E3%80%81%E7%BA%A7%E5%88%AB%E4%B8%8E%E5%B8%AE%E5%8A%A9"><span class="toc-number">1.5.4.</span> <span class="toc-text">命令的结构、级别与帮助</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86%EF%BC%88%E8%80%83%E8%AF%95%E9%AB%98%E9%A2%91%EF%BC%89"><span class="toc-number">1.5.5.</span> <span class="toc-text">配置文件管理（考试高频）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE"><span class="toc-number">1.5.6.</span> <span class="toc-text">文件系统与基础配置</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#HDLC%E6%8E%A5%E5%8F%A3%E5%9C%B0%E5%9D%80%E5%80%9F%E7%94%A8%E9%85%8D%E7%BD%AE"><span class="toc-number">1.6.</span> <span class="toc-text">HDLC接口地址借用配置</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#R1-%E9%85%8D%E7%BD%AE%EF%BC%88%E5%B8%A6%E6%B3%A8%E9%87%8A%EF%BC%89"><span class="toc-number">1.6.1.</span> <span class="toc-text">R1 配置（带注释）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#R2-%E9%85%8D%E7%BD%AE%EF%BC%88%E5%B8%A6%E6%B3%A8%E9%87%8A%EF%BC%89"><span class="toc-number">1.6.2.</span> <span class="toc-text">R2 配置（带注释）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9F%A5%E7%9C%8B%E5%91%BD%E4%BB%A4%EF%BC%88%E5%B8%A6%E6%B3%A8%E9%87%8A%EF%BC%89"><span class="toc-number">1.6.3.</span> <span class="toc-text">查看命令（带注释）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88"><span class="toc-number">1.7.</span> <span class="toc-text">链路聚合</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88%E7%AE%80%E4%BB%8B"><span class="toc-number">1.7.1.</span> <span class="toc-text">链路聚合简介</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88%E7%9B%AE%E7%9A%84"><span class="toc-number">1.7.2.</span> <span class="toc-text">链路聚合目的</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88%E4%B8%BB%E8%A6%81%E6%9C%89%E4%BB%A5%E4%B8%8B%E4%B8%89%E4%B8%AA%E4%BC%98%E5%8A%BF"><span class="toc-number">1.7.3.</span> <span class="toc-text">链路聚合主要有以下三个优势</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88%EF%BC%88%E6%89%8B%E5%B7%A5%E6%A8%A1%E5%BC%8F%EF%BC%89"><span class="toc-number">1.7.4.</span> <span class="toc-text">以太网链路聚合（手工模式）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%89%E5%B1%82%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88%E9%85%8D%E7%BD%AE"><span class="toc-number">1.7.5.</span> <span class="toc-text">三层链路聚合配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88%EF%BC%88%E9%9D%99%E6%80%81LACP%E6%A8%A1%E5%BC%8F%EF%BC%89"><span class="toc-number">1.7.6.</span> <span class="toc-text">以太网链路聚合（静态LACP模式）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#vlan%E9%85%8D%E7%BD%AE"><span class="toc-number">1.8.</span> <span class="toc-text">vlan配置</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Mac%E8%A1%A8%E8%80%81%E5%8C%96%E6%97%B6%E9%97%B4"><span class="toc-number">1.8.1.</span> <span class="toc-text">Mac表老化时间</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#vlan%E9%85%8D%E7%BD%AE%E5%91%BD%E4%BB%A4"><span class="toc-number">1.8.2.</span> <span class="toc-text">vlan配置命令</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#vlan%E7%AB%AF%E5%8F%A3%E7%B1%BB%E5%9E%8B"><span class="toc-number">1.8.3.</span> <span class="toc-text">vlan端口类型</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%8C%E5%B1%82%E4%BA%A4%E6%8D%A2%E6%9C%BA%E5%88%92%E5%88%86vlan%E7%BB%83%E4%B9%A0-access"><span class="toc-number">1.8.4.</span> <span class="toc-text">二层交换机划分vlan练习-access</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#vlan%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%E4%BA%8C%E5%B1%82%E4%BA%A4%E6%8D%A2%E6%9C%BA-trunk"><span class="toc-number">1.8.5.</span> <span class="toc-text">vlan基础配置二层交换机-trunk</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#vlan%E7%9A%84%E6%B7%B7%E5%90%88%E7%AB%AF%E5%8F%A3%E9%85%8D%E7%BD%AE"><span class="toc-number">1.8.6.</span> <span class="toc-text">vlan的混合端口配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%85%8D%E7%BD%AE%E5%9F%BA%E4%BA%8EMAC%E5%9C%B0%E5%9D%80%E5%88%92%E5%88%86VLAN"><span class="toc-number">1.8.7.</span> <span class="toc-text">配置基于MAC地址划分VLAN</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#hybrid%E6%8E%A5%E5%8F%A3%E7%9A%84%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE"><span class="toc-number">1.8.8.</span> <span class="toc-text">hybrid接口的基础配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E5%9F%BA%E6%9C%AC%E7%89%B9%E6%80%A7%E5%AE%9E%E9%AA%8C"><span class="toc-number">1.8.9.</span> <span class="toc-text">VLAN基本特性实验</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E9%97%B4%E9%80%9A%E4%BF%A1%E2%80%93%E8%B7%AF%E7%94%B1%E5%99%A8%E4%B8%8A%E6%AF%8F%E4%B8%AAvlan%E4%B8%80%E4%B8%AA%E7%89%A9%E7%90%86%E8%BF%9E%E6%8E%A5-%E4%B8%8D%E5%B8%B8%E7%94%A8"><span class="toc-number">1.8.10.</span> <span class="toc-text">VLAN间通信–路由器上每个vlan一个物理连接(不常用)</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E9%97%B4%E9%80%9A%E4%BF%A1%E2%80%93%E5%8D%95%E8%87%82%E8%B7%AF%E7%94%B1"><span class="toc-number">1.8.11.</span> <span class="toc-text">VLAN间通信–单臂路由</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%89%E5%B1%82%E4%BA%A4%E6%8D%A2%E6%9C%BA%E2%80%93VLANif%E9%85%8D%E7%BD%AE%E6%A1%88%E4%BE%8B"><span class="toc-number">1.8.12.</span> <span class="toc-text">三层交换机–VLANif配置案例</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E9%97%B4%E8%B7%AF%E7%94%B1%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C"><span class="toc-number">1.8.13.</span> <span class="toc-text">VLAN间路由综合实验</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E8%81%9A%E5%90%88%E9%85%8D%E7%BD%AE%E6%A1%88%E4%BE%8B"><span class="toc-number">1.8.14.</span> <span class="toc-text">VLAN聚合配置案例</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E9%AB%98%E7%BA%A7%E6%8A%80%E6%9C%AF-VLAN%E8%81%9A%E5%90%88%E7%BB%BC%E5%90%88%E9%85%8D%E7%BD%AE"><span class="toc-number">1.8.15.</span> <span class="toc-text">VLAN高级技术-VLAN聚合综合配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E9%AB%98%E7%BA%A7%E6%8A%80%E6%9C%AF-MUX-VLAN%E9%85%8D%E7%BD%AE%E6%A1%88%E4%BE%8B"><span class="toc-number">1.8.16.</span> <span class="toc-text">VLAN高级技术-MUX-VLAN配置案例</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E9%AB%98%E7%BA%A7%E6%8A%80%E6%9C%AF-%E5%9F%BA%E6%9C%ACQinQ"><span class="toc-number">1.8.17.</span> <span class="toc-text">VLAN高级技术-基本QinQ</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E9%AB%98%E7%BA%A7%E6%8A%80%E6%9C%AF-%E7%81%B5%E6%B4%BBQinQ"><span class="toc-number">1.8.18.</span> <span class="toc-text">VLAN高级技术-灵活QinQ</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN-%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88%E5%AE%9E%E9%AA%8C"><span class="toc-number">1.8.19.</span> <span class="toc-text">VLAN+链路聚合实验</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VLAN%E9%97%B4%E8%B7%AF%E7%94%B1-%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88"><span class="toc-number">1.8.20.</span> <span class="toc-text">VLAN间路由+链路聚合</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A1%B9%E7%9B%AE%E4%B8%80%EF%BC%9A%E5%8D%95%E8%87%82%E8%B7%AF%E7%94%B1-telnet-%E9%80%9F%E7%8E%87%E5%8F%8C%E5%B7%A5"><span class="toc-number">1.8.21.</span> <span class="toc-text">项目一：单臂路由+telnet+速率双工</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E5%AE%89%E5%85%A8"><span class="toc-number">1.9.</span> <span class="toc-text">以太网交换安全</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E5%AE%89%E5%85%A8-%E7%AB%AF%E5%8F%A3%E9%9A%94%E7%A6%BB"><span class="toc-number">1.9.1.</span> <span class="toc-text">以太网交换安全-端口隔离</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E5%AE%89%E5%85%A8-MAC%E5%9C%B0%E5%9D%80%E8%A1%A8%E5%AE%89%E5%85%A8-%E9%9D%99%E6%80%81%E5%92%8C%E9%BB%91%E6%B4%9EMAC"><span class="toc-number">1.9.2.</span> <span class="toc-text">以太网交换安全-MAC地址表安全-静态和黑洞MAC</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E6%9C%BA%E5%AE%89%E5%85%A8-MAC%E5%9C%B0%E5%9D%80%E8%A1%A8%E5%AE%89%E5%85%A8%E9%85%8D%E7%BD%AE"><span class="toc-number">1.9.3.</span> <span class="toc-text">以太网交换机安全-MAC地址表安全配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E5%AE%89%E5%85%A8-%E7%AB%AF%E5%8F%A3%E5%AE%89%E5%85%A8-%E5%AE%89%E5%85%A8%E5%8A%A8%E6%80%81MAC"><span class="toc-number">1.9.4.</span> <span class="toc-text">以太网交换安全-端口安全-安全动态MAC</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E5%AE%89%E5%85%A8-MAC%E5%9C%B0%E5%9D%80%E6%BC%82%E7%A7%BB%E9%85%8D%E7%BD%AE"><span class="toc-number">1.9.5.</span> <span class="toc-text">以太网交换安全-MAC地址漂移配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E5%AE%89%E5%85%A8-%E6%B5%81%E9%87%8F%E6%8A%91%E5%88%B6"><span class="toc-number">1.9.6.</span> <span class="toc-text">以太网交换安全-流量抑制</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E5%AE%89%E5%85%A8-%E9%A3%8E%E6%9A%B4%E6%8E%A7%E5%88%B6"><span class="toc-number">1.9.7.</span> <span class="toc-text">以太网交换安全-风暴控制</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A5%E5%A4%AA%E7%BD%91%E4%BA%A4%E6%8D%A2%E5%AE%89%E5%85%A8-IPSG%E9%85%8D%E7%BD%AE"><span class="toc-number">1.9.8.</span> <span class="toc-text">以太网交换安全-IPSG配置</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#IP%E8%B7%AF%E7%94%B1%E9%85%8D%E7%BD%AE"><span class="toc-number">1.10.</span> <span class="toc-text">IP路由配置</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%9D%99%E6%80%81%E8%B7%AF%E7%94%B1%E9%85%8D%E7%BD%AE%E4%B8%BE%E4%BE%8B"><span class="toc-number">1.10.1.</span> <span class="toc-text">静态路由配置举例</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#IP%E8%B7%AF%E7%94%B1%E5%9F%BA%E7%A1%80-%E9%9D%99%E6%80%81%E8%B7%AF%E7%94%B1-%E7%AD%89%E4%BB%B7%E8%B7%AF%E7%94%B1"><span class="toc-number">1.10.2.</span> <span class="toc-text">IP路由基础-静态路由-等价路由</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#IP%E8%B7%AF%E7%94%B1%E5%9F%BA%E7%A1%80-%E9%9D%99%E6%80%81%E8%B7%AF%E7%94%B1-%E6%B5%AE%E5%8A%A8%E8%B7%AF%E7%94%B1"><span class="toc-number">1.10.3.</span> <span class="toc-text">IP路由基础-静态路由-浮动路由</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#IP%E8%B7%AF%E7%94%B1%E5%9F%BA%E7%A1%80-%E9%9D%99%E6%80%81%E8%B7%AF%E7%94%B1-%E8%B7%AF%E7%94%B1%E9%80%92%E5%BD%92"><span class="toc-number">1.10.4.</span> <span class="toc-text">IP路由基础-静态路由-路由递归</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#IP%E8%B7%AF%E7%94%B1%E5%9F%BA%E7%A1%80-%E7%BC%BA%E7%9C%81%E8%B7%AF%E7%94%B1%E9%85%8D%E7%BD%AE"><span class="toc-number">1.10.5.</span> <span class="toc-text">IP路由基础-缺省路由配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#IP%E8%B7%AF%E7%94%B1%E5%9F%BA%E7%A1%80-%E8%B7%AF%E7%94%B1%E4%BC%98%E9%80%89-%E9%9D%99%E6%80%81%E5%92%8C%E7%BC%BA%E7%9C%81%E8%B7%AF%E7%94%B1"><span class="toc-number">1.10.6.</span> <span class="toc-text">IP路由基础-路由优选-静态和缺省路由</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%B7%AF%E7%94%B1%E4%BF%A1%E6%81%AF%E5%8D%8F%E8%AE%AE-RIP"><span class="toc-number">1.10.7.</span> <span class="toc-text">路由信息协议-RIP</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86"><span class="toc-number">1.10.7.1.</span> <span class="toc-text">工作原理</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#RIP%E5%8D%8F%E8%AE%AE%E5%9F%BA%E6%9C%AC%E9%85%8D%E7%BD%AE"><span class="toc-number">1.10.7.2.</span> <span class="toc-text">RIP协议基本配置</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#RIP%E7%8E%AF%E8%B7%AF"><span class="toc-number">1.10.7.3.</span> <span class="toc-text">RIP环路</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#RIP%E8%AE%A4%E8%AF%81-%E6%8A%91%E5%88%B6%E6%8E%A5%E5%8F%A3"><span class="toc-number">1.10.7.4.</span> <span class="toc-text">RIP认证+抑制接口</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#RIP%E8%B7%AF%E7%94%B1%E4%B8%8D%E5%90%8C%E7%89%88%E6%9C%AC%E9%85%8D%E7%BD%AE"><span class="toc-number">1.10.7.5.</span> <span class="toc-text">RIP路由不同版本配置</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%9D%99%E6%80%81%E8%B7%AF%E7%94%B1-%E4%B8%8D%E5%90%8C%E4%BA%A4%E6%8D%A2%E6%9C%BA%E4%B8%8D%E5%90%8CVLAN%E4%BA%92%E9%80%9A"><span class="toc-number">1.10.8.</span> <span class="toc-text">静态路由-不同交换机不同VLAN互通</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A1%B9%E7%9B%AE%E4%B8%89%EF%BC%9ARIP%E5%92%8C%E9%9D%99%E6%80%81%E8%B7%AF%E7%94%B1%E5%8F%8A%E8%B7%AF%E7%94%B1%E5%BC%95%E5%85%A5"><span class="toc-number">1.10.9.</span> <span class="toc-text">项目三：RIP和静态路由及路由引入</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C%E8%80%83%E8%AF%95%E9%A2%98%E7%9B%AE%E2%80%93%E7%AE%80%EF%BC%88Static%EF%BC%89"><span class="toc-number">1.10.10.</span> <span class="toc-text">综合实验考试题目–简（Static）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C%E8%80%83%E8%AF%95%E9%A2%98%E7%9B%AE"><span class="toc-number">1.10.11.</span> <span class="toc-text">综合实验考试题目</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%95%B0%E9%80%9A%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C%E9%A1%B9%E7%9B%AE1%EF%BC%88VLAN%E3%80%81Static%EF%BC%89"><span class="toc-number">1.10.12.</span> <span class="toc-text">数通综合实验项目1（VLAN、Static）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%BD%91%E7%BB%9C%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C1-IP%E7%BC%96%E5%9D%80%E5%8F%8A%E9%9D%99%E6%80%81%E8%B7%AF%E7%94%B1"><span class="toc-number">1.10.13.</span> <span class="toc-text">网络综合实验1-IP编址及静态路由</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%BB%BC%E5%90%88%E6%B1%87%E6%80%BBVLAN%E3%80%81%E5%8D%95%E8%87%82%E8%B7%AF%E7%94%B1%E3%80%81%E9%9D%99%E6%80%81%E8%B7%AF%E7%94%B1%E3%80%81Telnet"><span class="toc-number">1.10.14.</span> <span class="toc-text">综合汇总VLAN、单臂路由、静态路由、Telnet</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C-%E9%93%BE%E8%B7%AF%E8%81%9A%E5%90%88%E3%80%81VLAN%E3%80%81%E5%8D%95%E8%87%82%E8%B7%AF%E7%94%B1%E3%80%81%E9%9D%99%E6%80%81%E8%B7%AF%E7%94%B1%E3%80%81Telnet"><span class="toc-number">1.10.15.</span> <span class="toc-text">综合实验-链路聚合、VLAN、单臂路由、静态路由、Telnet</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%BA%90%E4%B8%8E%E5%A4%87%E8%80%83%E5%BB%BA%E8%AE%AE"><span class="toc-number">1.11.</span> <span class="toc-text">学习资源与备考建议</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%98%E6%96%B9%E3%80%8C%E5%9B%9B%E4%BB%B6%E5%A5%97%E3%80%8D"><span class="toc-number">1.11.1.</span> <span class="toc-text">官方「四件套」</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%9E%E9%AA%8C%E7%8E%AF%E5%A2%83"><span class="toc-number">1.11.2.</span> <span class="toc-text">实验环境</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%A4%8D%E4%B9%A0%E9%A1%BA%E5%BA%8F%E5%BB%BA%E8%AE%AE"><span class="toc-number">1.11.3.</span> <span class="toc-text">复习顺序建议</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"><span class="toc-number">1.12.</span> <span class="toc-text">参考资料</span></a></li></ol></li></ol></div></div><footer><nobr><span class="icp-title">©</span><span class="icp-content">2025 Blue Eagle All rights reserved.</span></nobr><br><nobr>Published with <a target="_blank" rel="noopener" href="http://hexo.io">Hexo</a></nobr><wbr><nobr> Theme <a target="_blank" rel="noopener" href="https://github.com/Yue-plus/hexo-theme-arknights">Arknights</a></nobr><wbr><nobr> by <a target="_blank" rel="noopener" href="https://github.com/Yue-plus">Yue_plus</a></nobr></footer></aside></main><canvas id="canvas-dust"></canvas></body></html>
